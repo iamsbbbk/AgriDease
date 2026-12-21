@@ -1,0 +1,9 @@
+# Python 3.11–3.12. Install matching PyTorch wheels for your CUDA runtime first.
+torch==2.8.0
+torchvision==0.23.0
+numpy>=1.26,<3
+Pillow>=10,<13
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+transformers>=4.57.1,<5
+accelerate>=1.10,<2
+safetensors>=0.5

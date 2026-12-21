@@ -1,0 +1,12 @@
+# Only named release files belong in this source-only repository.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!requirements.txt
+!train_cohi.py
+!eval_cohi.py
+!args14.json
+!agridease.py
+!test_core.py
+!SHA256SUMS
